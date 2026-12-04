@@ -1,5 +1,5 @@
 context:
-  version: 1.2.2
+  version: "1.2.3"
 
 package:
   name: cobs-python
@@ -7,10 +7,10 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/c/cobs/cobs-${{ version }}.tar.gz
-    sha256: dbdd5e32111d72786f83d0c269215dcd6ac629b1ac1962c6878221f3b2ca98da
+    sha256: d2e0c1c99ad105d33f186cd4ea06b25e3be130f6a9100c0a10f87fc0c10ff29b
 
 build:
-  number: 2
+  number: 0
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
